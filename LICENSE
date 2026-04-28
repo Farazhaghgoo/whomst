@@ -1,0 +1,84 @@
+PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2025 Faraz Haghgoo. All rights reserved.
+
+"Whomst", the Whomst quiz engine, all character names, character descriptions,
+character trait vectors, quiz questions, scoring algorithms, compatibility
+engine, share mechanics, and all associated creative content contained in this
+repository are the exclusive intellectual property of the copyright holder.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WHAT IS PERMITTED
+
+  · You may view this source code for personal, non-commercial reference.
+  · You may submit bug reports or suggestions via the official project channels.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WHAT IS PROHIBITED
+
+The following are strictly prohibited without prior written permission from the
+copyright holder:
+
+  1. COPYING & REDISTRIBUTION
+     You may not copy, reproduce, republish, upload, post, transmit, or
+     distribute any part of this software or its content, in any form or by
+     any means, electronic or mechanical.
+
+  2. MODIFICATION & DERIVATIVE WORKS
+     You may not modify, adapt, translate, create derivative works from, or
+     build upon this software, in whole or in part. This includes porting
+     the codebase to another language or framework.
+
+  3. COMMERCIAL USE
+     You may not use this software, its code, its scoring engine, its quiz
+     mechanics, or any portion thereof for commercial purposes, including
+     operating a competing or similar service, without an explicit commercial
+     license agreement signed by the copyright holder.
+
+  4. CLONING THE CONCEPT WITH THIS CODE
+     You may not use the code, architecture, algorithms, character structure,
+     or content schema from this repository as a template or foundation for
+     a competing personality-quiz product or service.
+
+  5. CONTENT THEFT
+     The character names, taglines, descriptions, toxic traits, catchphrases,
+     "moments" copy, and all other creative text in this repository are
+     original creative works protected by copyright. You may not reproduce,
+     paraphrase, or substantially imitate them in any product or publication.
+
+  6. SUBLICENSING
+     You may not sublicense, sell, rent, lease, transfer, assign, or otherwise
+     convey any rights in this software to any third party.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+INTELLECTUAL PROPERTY
+
+The name "Whomst", the quiz format, the 12-dimensional trait-vector scoring
+system, the rarity tier system, the share-code encoding mechanism, and the
+overall product concept as implemented here are proprietary to the copyright
+holder. Making a substantially similar product using independently written code
+does not exempt you from intellectual property claims if the result is
+demonstrably derived from or imitative of this work.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+NO WARRANTY
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH THE SOFTWARE.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+LICENSING INQUIRIES
+
+For commercial licensing, partnership inquiries, or written permission requests,
+contact: farazhaghgoo1@gmail.com
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Violation of this license may result in legal action under applicable copyright,
+intellectual property, and unfair competition laws.
