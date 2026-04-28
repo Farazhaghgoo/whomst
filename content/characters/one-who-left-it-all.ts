@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const oneWhoLeftItAll: Character = {
+  id: 'one-who-left-it-all',
+  slug: 'one-who-left-it-all',
+  name: 'The One Who Sold Everything and Moved',
+  tagline: 'Left a career, a lease, and a city. Says they have no regrets. Mostly true.',
+  rarity: 'legendary',
+  traitVector: {
+    chaos: 7,
+    intellect: 6,
+    empathy: 8,
+    mischief: 3,
+    loyalty: 4,
+    vanity: 1,
+    cynicism: 5,
+    whimsy: 7,
+    aggression: 2,
+    introspection: 9,
+    materialism: 1,
+    weirdness: 8,
+  },
+  description:
+    'You reached a point — most people reach the point and turn back, but you didn\'t — where you could see, very clearly, that the life you were building was someone else\'s idea of a good life. So you stopped building it.\n\nPeople either deeply admire you or deeply resent you for this, because you made visible something they\'re trying not to think about. You didn\'t do it to make a point. You did it because staying felt worse than the uncertainty of leaving. You were right. It was also harder than you expected. You don\'t tell people that part because it sounds like a complication and it isn\'t — it\'s just also true.',
+  themesong: '"Holocene" by Bon Iver — the one that hits when you\'ve arrived somewhere that asks something of you',
+  toxicTrait: 'You sometimes give life advice as if the specific thing you did is universally applicable',
+  catchphrase: 'I just decided to stop waiting.',
+  pastLife: 'A monk who left the monastery and then also left the village and then also left the country',
+  modernJob: 'Something remote / something local to wherever they are now / something that doesn\'t translate to LinkedIn',
+  bestFriend: 'witch-tea',
+  nemesis: 'unhinged-pinterest',
+  ifTheyTexted: 'i\'m in a different city now. long story. coffee?',
+  inTheirNaturalHabitat: 'Somewhere new / a rental with personality / anywhere that isn\'t where they were before',
+  signatureMove: 'Describing their current situation with an accuracy that makes it sound entirely chosen',
+  wouldNeverAdmit: 'Sometimes misses something specific about the old life and doesn\'t say so',
+  photoUrl: '/characters/one-who-left-it-all.jpg',
+  illustrationUrl: '/api/illustration/one-who-left-it-all',
+  ogImageStyle: {
+    bgColor: '#EBF0E4',
+    accentColor: '#3D6E20',
+    emoji: '🎒',
+  },
+}

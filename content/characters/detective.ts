@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const detective: Character = {
+  id: 'detective',
+  slug: 'detective',
+  name: 'A Detective Who Aged Out of It',
+  tagline: 'Solved everything. Doesn’t care anymore. Right about everyone.',
+  rarity: 'rare',
+  traitVector: {
+    chaos: 3,
+    intellect: 9,
+    empathy: 6,
+    mischief: 4,
+    loyalty: 7,
+    vanity: 3,
+    cynicism: 9,
+    whimsy: 3,
+    aggression: 4,
+    introspection: 8,
+    materialism: 4,
+    weirdness: 5,
+  },
+  description:
+    'You used to care. You worked the case. You stayed late. You ruined three relationships and skipped two funerals and at the end of it you were correct, and being correct was, you discovered, a lot smaller than you’d been promised. So you stopped. Sort of.\n\nYou still notice. You still know who’s lying at the dinner table. You don’t say anything anymore — it’s not your job and they wouldn’t thank you. You read a lot. You have one good friend who knows your real first name. The rest of the world gets your last name and your shrug.',
+  themesong: '"In the Aeroplane Over the Sea" by Neutral Milk Hotel, but only on long drives',
+  toxicTrait: 'You will solve the puzzle in someone’s relationship in their first sentence and not tell them',
+  catchphrase: 'You already know.',
+  pastLife: 'Probably a Roman magistrate who let a guilty man go because the trial bored them',
+  modernJob: 'Was a detective. Now does "freelance research." (You don’t want to know what that means.)',
+  bestFriend: 'diner-stayer',
+  nemesis: 'witch-tea',
+  ifTheyTexted: 'the answer is the obvious one. it usually is.',
+  inTheirNaturalHabitat: 'Anywhere there\'s a discrepancy / a quiet booth with sightlines to the door / re-reading a conversation looking for the thing they missed',
+  signatureMove: 'Asking the one clarifying question that ends the entire discussion',
+  wouldNeverAdmit: 'Is occasionally wrong and updates quietly without ever acknowledging it happened',
+  photoUrl: '/characters/detective.jpg',
+  illustrationUrl: '/api/illustration/detective',
+  ogImageStyle: {
+    bgColor: '#22272E',
+    accentColor: '#A0A8B0',
+    emoji: '🚬',
+  },
+}

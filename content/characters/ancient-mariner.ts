@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const ancientMariner: Character = {
+  id: 'ancient-mariner',
+  slug: 'ancient-mariner',
+  name: 'The Ancient Mariner at the Bar',
+  tagline: 'Has seen things. Will tell you about the things. You will be glad they did.',
+  rarity: 'legendary',
+  traitVector: {
+    chaos: 2,
+    intellect: 7,
+    empathy: 6,
+    mischief: 2,
+    loyalty: 7,
+    vanity: 2,
+    cynicism: 8,
+    whimsy: 2,
+    aggression: 3,
+    introspection: 9,
+    materialism: 3,
+    weirdness: 7,
+  },
+  description:
+    'You have been through something. Maybe multiple somethings. You don\'t lead with this — you lead with listening, which is rarer than it sounds — but when the moment is right you say the thing that cuts straight through, and the person you\'re talking to feels seen in a way they didn\'t expect from a stranger at a bar.\n\nYou are deeply cynical about systems and deeply human about people. You believe institutions mostly let you down and that individuals sometimes don\'t. You have stopped being surprised by disappointment and started being genuinely moved by moments of ordinary decency. You tip well. You remember names. You know when someone is about to cry before they do.',
+  themesong: '"The Trapeze Swinger" by Iron & Wine — long, specific, worth every minute',
+  toxicTrait: 'Your stories always have a lesson and you\'re not subtle about when the lesson is starting',
+  catchphrase: 'That reminds me of something that happened in — actually, do you have a minute?',
+  pastLife: 'Exactly what it sounds like: a sailor who survived something and never fully came back from shore',
+  modernJob: 'Retired something / retired nothing / trades knowledge for company at a corner table',
+  bestFriend: 'haunted-library',
+  nemesis: 'aspiring-influencer',
+  ifTheyTexted: 'you doing okay. genuinely asking.',
+  inTheirNaturalHabitat: 'A corner seat / the long end of a bar / anywhere someone just sat down and looks like they have a minute',
+  signatureMove: 'Saying one thing that makes the other person rethink the last two years of their life',
+  wouldNeverAdmit: 'Lonely in a specific way they\'ve made peace with and rarely mention',
+  photoUrl: '/characters/ancient-mariner.jpg',
+  illustrationUrl: '/api/illustration/ancient-mariner',
+  ogImageStyle: {
+    bgColor: '#E4EEF5',
+    accentColor: '#1E4E6E',
+    emoji: '⚓',
+  },
+}

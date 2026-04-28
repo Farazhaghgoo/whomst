@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const raccoonInTheSnacks: Character = {
+  id: 'raccoon-in-the-snacks',
+  slug: 'raccoon-in-the-snacks',
+  name: 'Raccoon Energy Fully Activated',
+  tagline: 'Found something. Don\'t ask where. It\'s theirs now.',
+  rarity: 'cursed',
+  traitVector: {
+    chaos: 10,
+    intellect: 3,
+    empathy: 2,
+    mischief: 9,
+    loyalty: 2,
+    vanity: 3,
+    cynicism: 4,
+    whimsy: 7,
+    aggression: 6,
+    introspection: 1,
+    materialism: 2,
+    weirdness: 9,
+  },
+  description:
+    'You operate on instinct, appetite, and a very short planning horizon. Something interesting appeared. You investigated. You acquired it. Someone said no. You considered the no and then did the thing anyway.\n\nYou are not malicious. You are not strategic. You are a creature of pure immediate interest and the collateral damage is honestly not something you spend a lot of time on. The trash can is open. That is a fact about the world. These are chips. They are available. The logic is clean.\n\nPeople find you either deeply alarming or extremely entertaining and you have never once thought about which camp any given person falls into because that would require you to stop moving.',
+  themesong: '"We Will Rock You" by Queen — played at a slightly wrong speed in an empty parking lot at 3am',
+  toxicTrait: 'Has eaten something that was clearly not yours and made sustained eye contact while doing it',
+  catchphrase: 'Mine now.',
+  pastLife: 'A raccoon, probably',
+  modernJob: 'Honestly unclear / whatever creates the most interesting situation / first on the scene when anything happens',
+  bestFriend: '3am-goblin',
+  nemesis: 'sentient-roomba',
+  ifTheyTexted: 'found something. can\'t explain. coming over',
+  inTheirNaturalHabitat: 'Any unattended food situation / a garbage night / anywhere that should be locked but isn\'t quite',
+  signatureMove: 'Acquiring something without having any plan for what happens after',
+  wouldNeverAdmit: 'Occasionally finds something genuinely valuable and doesn\'t know what to do with it',
+  photoUrl: '/characters/raccoon-in-the-snacks.jpg',
+  illustrationUrl: '/api/illustration/raccoon-in-the-snacks',
+  ogImageStyle: {
+    bgColor: '#F0ECE4',
+    accentColor: '#5D4037',
+    emoji: '🦝',
+  },
+}

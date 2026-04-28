@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const hauntedLibrary: Character = {
+  id: 'haunted-library',
+  slug: 'haunted-library',
+  name: 'The Slightly Haunted Library',
+  tagline: 'Open until 9pm. Watching always.',
+  rarity: 'rare',
+  traitVector: {
+    chaos: 4,
+    intellect: 9,
+    empathy: 6,
+    mischief: 6,
+    loyalty: 7,
+    vanity: 2,
+    cynicism: 5,
+    whimsy: 7,
+    aggression: 2,
+    introspection: 9,
+    materialism: 1,
+    weirdness: 9,
+  },
+  description:
+    'You are not haunted in a scary way. You are haunted in a soft, hospitable way — the kind where the lights flicker just enough that newcomers leave but regulars feel held. You know where every book is even when nobody’s reshelved them. You remember every visitor. You particularly like the ones who cry quietly in the periodicals section.\n\nYou are not afraid of being alone. You have never been alone. There are at least three of you in here at any given time and you’re all on good terms.',
+  themesong: '"Clair de Lune," but also the sound of someone turning a page very slowly',
+  toxicTrait: 'You have absolutely moved a book just to see if someone notices',
+  catchphrase: 'Returned. Eventually.',
+  pastLife: 'A monastery scriptorium that nobody officially closed down, just sort of forgot about',
+  modernJob: 'You ARE the job. Co-managed by a librarian named Pat and at least one ghost named Eleanor.',
+  bestFriend: 'loved-knife',
+  nemesis: 'stage-manager',
+  ifTheyTexted: '[your overdue book has been returned by an unknown patron]',
+  inTheirNaturalHabitat: 'The stacks / a specific table at a specific coffee shop / any Wikipedia rabbit hole with no visible exit',
+  signatureMove: 'Referencing something obscure that turns out to be exactly what was needed',
+  wouldNeverAdmit: 'Has cried over a book while sitting alone and told no one about it',
+  photoUrl: '/characters/haunted-library.jpg',
+  illustrationUrl: '/api/illustration/haunted-library',
+  ogImageStyle: {
+    bgColor: '#E8DFC8',
+    accentColor: '#3D4A6B',
+    emoji: '📚',
+  },
+}

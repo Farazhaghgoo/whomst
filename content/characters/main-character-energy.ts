@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const mainCharacterEnergy: Character = {
+  id: 'main-character-energy',
+  slug: 'main-character-energy',
+  name: 'The One Who Is Always the Protagonist',
+  tagline: 'Convinced their life would make an incredible limited series.',
+  rarity: 'common',
+  traitVector: {
+    chaos: 6,
+    intellect: 5,
+    empathy: 3,
+    mischief: 6,
+    loyalty: 4,
+    vanity: 9,
+    cynicism: 2,
+    whimsy: 7,
+    aggression: 3,
+    introspection: 2,
+    materialism: 6,
+    weirdness: 3,
+  },
+  description:
+    'You experience life cinematically. When something happens to you, you narrate it. Not out loud, usually. But internally there is a voiceover. There are establishing shots. There are themes.\n\nYou are not delusional — you are simply aware that your perspective is the most important one in any given situation. Other people are supporting characters, which doesn\'t mean you don\'t love them. It means you love them like a protagonist loves their ensemble: completely, loudly, and without wondering how they feel when you leave the room.',
+  themesong: '"Mr. Brightside" by The Killers — you\'re not sure if it\'s about you but you\'re sure it\'s about you',
+  toxicTrait: 'You have told the same story about yourself at least eleven times this month',
+  catchphrase: 'Wait, you have to hear what happened to me.',
+  pastLife: 'A Victorian explorer who wrote extensively about places that already had people living in them',
+  modernJob: 'Something that sounds more dramatic than it is / aspiring memoirist',
+  bestFriend: 'cool-aunt',
+  nemesis: 'group-chat-anthropologist',
+  ifTheyTexted: 'okay so you will NOT believe what just happened to me',
+  inTheirNaturalHabitat: 'Any room with an audience / a situation with good lighting / the center of any story being told',
+  signatureMove: 'Narrating their own life internally while it\'s actively happening',
+  wouldNeverAdmit: 'Re-reads their own old texts sometimes to check if they came across well',
+  photoUrl: '/characters/main-character-energy.jpg',
+  illustrationUrl: '/api/illustration/main-character-energy',
+  ogImageStyle: {
+    bgColor: '#F5E6C8',
+    accentColor: '#E8A520',
+    emoji: '🎬',
+  },
+}

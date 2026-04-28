@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const knightForgotQuest: Character = {
+  id: 'knight-forgot-quest',
+  slug: 'knight-forgot-quest',
+  name: 'A Knight Who Forgot Why The Quest Started',
+  tagline: 'Continuing west. Vibes-based. Honor intact.',
+  rarity: 'legendary',
+  traitVector: {
+    chaos: 5,
+    intellect: 5,
+    empathy: 9,
+    mischief: 4,
+    loyalty: 10,
+    vanity: 4,
+    cynicism: 2,
+    whimsy: 8,
+    aggression: 4,
+    introspection: 6,
+    materialism: 2,
+    weirdness: 6,
+  },
+  description:
+    'Three years in, you are absolutely still on the quest. You forgot what it was about somewhere around month four — possibly a princess, possibly a cursed sword, possibly a very specific kind of bread. It doesn’t matter now. You help every village you pass through. You adopt every dog. You weep openly at sunsets. The quest will take as long as it takes.\n\nPeople think you’re slow. You’re not slow. You are operating on a longer timescale than them. They will understand eventually. Or they won’t. You have a horse to feed.',
+  themesong: '"The Boys Are Back in Town," but acoustic, played at a tavern by someone you’ll definitely be friends with by morning',
+  toxicTrait: 'You will not turn back. Even if it would be reasonable. ESPECIALLY if it would be reasonable.',
+  catchphrase: 'I have given my word. I cannot remember to whom.',
+  pastLife: 'Probably a different knight. The lineage is, frankly, hard to follow.',
+  modernJob: 'A trail guide who keeps adopting their clients’ unresolved emotional baggage',
+  bestFriend: 'diner-stayer',
+  nemesis: 'sentient-roomba',
+  ifTheyTexted: 'will be late. helped a stranger. it was important.',
+  inTheirNaturalHabitat: 'Mid-errand / a map from three years ago / somewhere on the way to somewhere they may have already forgotten',
+  signatureMove: 'Getting comprehensively sidetracked by something interesting and adjacent to the actual goal',
+  wouldNeverAdmit: 'Sometimes forgets what they were doing and it turns out fine, and this is not a coincidence',
+  photoUrl: '/characters/knight-forgot-quest.jpg',
+  illustrationUrl: '/api/illustration/knight-forgot-quest',
+  ogImageStyle: {
+    bgColor: '#F2E8D0',
+    accentColor: '#A86A2C',
+    emoji: '⚔️',
+  },
+}

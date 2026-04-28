@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const dinerStayer: Character = {
+  id: 'diner-stayer',
+  slug: 'diner-stayer',
+  name: 'The One Who Stayed at the Diner Past Closing',
+  tagline: 'Refilled your coffee. Heard the whole thing. Didn’t flinch.',
+  rarity: 'rare',
+  traitVector: {
+    chaos: 2,
+    intellect: 5,
+    empathy: 9,
+    mischief: 2,
+    loyalty: 9,
+    vanity: 2,
+    cynicism: 3,
+    whimsy: 5,
+    aggression: 2,
+    introspection: 7,
+    materialism: 2,
+    weirdness: 4,
+  },
+  description:
+    'It’s 1am. The booths are empty. The lights are still on because of you, and they’ll stay on as long as your friend needs them. You don’t fix things. You don’t suggest things. You don’t check your phone. You sit. You listen. You order pancakes you don’t want, because the friend ordered pancakes they don’t want, and that’s the deal.\n\nThe people you love can find you any time. They know this. It’s the most consistent thing in their lives. You will never call yourself a good friend out loud. You don’t need the credit. You have, in your whole life, only ever wanted them to be okay.',
+  themesong: '"This Must Be the Place" by Talking Heads, but the slow live cover',
+  toxicTrait: 'You will sit through a 4-hour conversation about someone’s ex when you have work in the morning',
+  catchphrase: 'Take your time.',
+  pastLife: 'A village carpenter who was, very quietly, the reason the whole village held together',
+  modernJob: 'Probably a nurse, librarian, or middle-school teacher. Definitely underpaid.',
+  bestFriend: 'detective',
+  nemesis: '3am-goblin',
+  ifTheyTexted: 'i’m awake. call if you need to.',
+  inTheirNaturalHabitat: 'The same booth at the same diner / any table past midnight / the last person still there when everyone else has left',
+  signatureMove: 'Staying until the very last person is done, which is always them',
+  wouldNeverAdmit: 'Is quietly the reason the friend group hasn\'t dissolved — and never brings it up',
+  photoUrl: '/characters/diner-stayer.jpg',
+  illustrationUrl: '/api/illustration/diner-stayer',
+  ogImageStyle: {
+    bgColor: '#F5E8D0',
+    accentColor: '#A8744E',
+    emoji: '☕',
+  },
+}

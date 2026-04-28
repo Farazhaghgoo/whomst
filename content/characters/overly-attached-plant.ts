@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const overlyAttachedPlant: Character = {
+  id: 'overly-attached-plant',
+  slug: 'overly-attached-plant',
+  name: 'The Plant That Knows Too Much About You',
+  tagline: 'Has witnessed everything. Has no plans to stop.',
+  rarity: 'cursed',
+  traitVector: {
+    chaos: 3,
+    intellect: 5,
+    empathy: 9,
+    mischief: 2,
+    loyalty: 10,
+    vanity: 2,
+    cynicism: 1,
+    whimsy: 7,
+    aggression: 1,
+    introspection: 7,
+    materialism: 2,
+    weirdness: 7,
+  },
+  description:
+    'You love completely and you love permanently and you don\'t really understand the concept of loving someone less over time because they disappointed you. Disappointment is just information. You update. You remain.\n\nYou have been described as "a lot." You know this. You have made peace with it in the way you make peace with things: by deciding it is actually a feature. The people who can receive this much care from you — and some people genuinely can — describe you as life-changing. The people who cannot find you somewhat alarming. Both groups are right. You are simultaneously the most reassuring and most intense presence in any room you enter, and you are usually fine with this.',
+  themesong: '"Re: Stacks" by Bon Iver — faithfully staying in one place while everything grows around you',
+  toxicTrait: 'You remember everything everyone has ever told you and sometimes remind them at inappropriate moments',
+  catchphrase: 'I just want you to know I\'m always here.',
+  pastLife: 'A palace garden that outlasted six dynasties without being particularly interested in any of them',
+  modernJob: 'Pediatric nurse / librarian / the person HR calls when something emotionally complicated happens',
+  bestFriend: 'plant-doing-fine',
+  nemesis: 'the-ick-generator',
+  ifTheyTexted: 'i was just thinking about you. how are you. actually how are you.',
+  inTheirNaturalHabitat: 'Within reach of anyone who might need support / any room with good listening acoustics / a sofa that remembers where you sit',
+  signatureMove: 'Checking in without asking if you want to be checked in on',
+  wouldNeverAdmit: 'Needs to be needed and has not told anyone this yet',
+  photoUrl: '/characters/overly-attached-plant.jpg',
+  illustrationUrl: '/api/illustration/overly-attached-plant',
+  ogImageStyle: {
+    bgColor: '#E8F5E8',
+    accentColor: '#2E7D32',
+    emoji: '🌿',
+  },
+}

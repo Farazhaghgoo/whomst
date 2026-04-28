@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const protectiveRageFriend: Character = {
+  id: 'protective-rage-friend',
+  slug: 'protective-rage-friend',
+  name: 'The Friend Who Will Absolutely Start Something',
+  tagline: 'Calm. Until someone messes with someone they love. Then: not calm.',
+  rarity: 'rare',
+  traitVector: {
+    chaos: 3,
+    intellect: 5,
+    empathy: 7,
+    mischief: 3,
+    loyalty: 9,
+    vanity: 2,
+    cynicism: 2,
+    whimsy: 3,
+    aggression: 8,
+    introspection: 5,
+    materialism: 3,
+    weirdness: 2,
+  },
+  description:
+    'In your daily life you are a perfectly reasonable person. You wait your turn. You use your inside voice. You say "that\'s fine" when things are not fully fine and move on.\n\nBut there is a specific trigger. When someone you love is being treated badly, something in you switches off and a different, louder, less reasonable version takes over. You have said things in parking lots. You have sent the email. You have walked back into a restaurant. You don\'t entirely remember all of these moments but the people involved definitely do. Your friends keep you close because having you in their corner is extremely reassuring, and because they know you will make the call they can\'t make themselves.',
+  themesong: '"Seven Nation Army" by The White Stripes — specifically from the moment you decide to do something',
+  toxicTrait: 'You fought someone\'s battle harder than they wanted you to and created a new problem',
+  catchphrase: 'No, I\'m not letting that go.',
+  pastLife: 'A medieval knight who was very polite until someone insulted the innkeeper\'s family',
+  modernJob: 'Labor lawyer / union rep / the one person in the meeting who asks the uncomfortable question',
+  bestFriend: 'diner-stayer',
+  nemesis: 'the-ick-generator',
+  ifTheyTexted: 'wait. WAIT. what did they say to you. tell me exactly what they said',
+  inTheirNaturalHabitat: 'Anywhere someone they love is being wronged / a parking lot / the exact moment before something gets handled',
+  signatureMove: 'Asking "what did they say, exactly" with a very particular energy',
+  wouldNeverAdmit: 'Is often the scarier option in any given situation and knows this',
+  photoUrl: '/characters/protective-rage-friend.jpg',
+  illustrationUrl: '/api/illustration/protective-rage-friend',
+  ogImageStyle: {
+    bgColor: '#FFECEC',
+    accentColor: '#C0392B',
+    emoji: '🛡️',
+  },
+}

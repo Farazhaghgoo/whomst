@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const chaosLibrarian: Character = {
+  id: 'chaos-librarian',
+  slug: 'chaos-librarian',
+  name: 'The Chaos Librarian',
+  tagline: 'Knows exactly where everything is in the pile. The pile is load-bearing.',
+  rarity: 'rare',
+  traitVector: {
+    chaos: 8,
+    intellect: 8,
+    empathy: 4,
+    mischief: 7,
+    loyalty: 3,
+    vanity: 3,
+    cynicism: 6,
+    whimsy: 6,
+    aggression: 5,
+    introspection: 7,
+    materialism: 2,
+    weirdness: 8,
+  },
+  description:
+    'Your system is invisible to everyone but you, which is how you like it. You know where every piece of paper is. You can find the article from three years ago. You have mentally cross-referenced seventeen things while someone else was still finishing their sentence.\n\nYou are also genuinely difficult to work with because your system cannot be explained to others and you have given up trying. You operate best alone or with one person who has decided to trust you completely. When you are given total autonomy you produce extraordinary results. When you are micromanaged you become genuinely dangerous in interesting ways.',
+  themesong: '"Weird Fishes / Arpeggi" by Radiohead — organized chaos, but the chaos is doing the work',
+  toxicTrait: 'You reorganized a shared project by yourself at midnight and told no one',
+  catchphrase: 'I know it looks like chaos. It\'s a different kind of order.',
+  pastLife: 'An alchemist whose workshop was genuinely terrifying but who had the best results in the region',
+  modernJob: 'Archivist / researcher / the freelancer who delivers exactly on time in a completely unverifiable process',
+  bestFriend: '3am-goblin',
+  nemesis: 'email-person',
+  ifTheyTexted: 'found the thing. yes I know I said I didn\'t have it. I found it.',
+  inTheirNaturalHabitat: 'A desk only they understand / three browser windows and one critical tab / a 2am research spiral',
+  signatureMove: 'Finding the exact thing everyone was sure didn\'t exist',
+  wouldNeverAdmit: 'The system does actually work and they are privately smug about it every single time',
+  photoUrl: '/characters/chaos-librarian.jpg',
+  illustrationUrl: '/api/illustration/chaos-librarian',
+  ogImageStyle: {
+    bgColor: '#E8F4F2',
+    accentColor: '#1A6B5E',
+    emoji: '📚',
+  },
+}

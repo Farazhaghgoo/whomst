@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const giftedKidBurnout: Character = {
+  id: 'gifted-kid-burnout',
+  slug: 'gifted-kid-burnout',
+  name: 'Recovering Gifted Kid',
+  tagline: 'They said you had so much potential. You are slowly figuring out what that cost.',
+  rarity: 'rare',
+  traitVector: {
+    chaos: 2,
+    intellect: 9,
+    empathy: 5,
+    mischief: 2,
+    loyalty: 6,
+    vanity: 3,
+    cynicism: 8,
+    whimsy: 2,
+    aggression: 3,
+    introspection: 8,
+    materialism: 3,
+    weirdness: 3,
+  },
+  description:
+    'You were very smart very early and everyone told you about it constantly, and this felt like love at the time. You learned that being impressive was the same as being safe. You got good grades and gold stars and then you got to adulthood and discovered that the gold stars stopped and the expectations didn\'t.\n\nYou are now very tired in a very specific way. Not lazy — tired. You are also, underneath the tiredness, still extremely curious about everything, still secretly capable of hyperfocusing on a problem for six hours, still annoyed when things are done sloppily. You just don\'t perform it anymore.',
+  themesong: '"Motion Sickness" by Phoebe Bridgers — retrospective without the resolution',
+  toxicTrait: 'You call tasks "not even hard" right before taking three weeks to start them',
+  catchphrase: 'I used to be so good at this.',
+  pastLife: 'A child prodigy in a Viennese court who burned out at seventeen and became a competent accountant',
+  modernJob: 'Something well below your tested IQ that you are actually more fulfilled by than you\'ll admit',
+  bestFriend: 'haunted-library',
+  nemesis: 'aspiring-influencer',
+  ifTheyTexted: 'does anyone else feel like they peaked at 11',
+  inTheirNaturalHabitat: 'Staring at a blank document / a task two weeks overdue / something they could finish in an hour if they started',
+  signatureMove: 'Giving a detailed explanation of why they haven\'t started instead of starting',
+  wouldNeverAdmit: 'Still privately proud when they finally do the thing, and the thing is good, because it always is',
+  photoUrl: '/characters/gifted-kid-burnout.jpg',
+  illustrationUrl: '/api/illustration/gifted-kid-burnout',
+  ogImageStyle: {
+    bgColor: '#ECE8F5',
+    accentColor: '#6247AA',
+    emoji: '🏆',
+  },
+}

@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const coolAunt: Character = {
+  id: 'cool-aunt',
+  slug: 'cool-aunt',
+  name: 'Someone’s Cool Aunt Without Kids',
+  tagline: 'Showing up with the wrong gift, exactly on time.',
+  rarity: 'uncommon',
+  traitVector: {
+    chaos: 7,
+    intellect: 6,
+    empathy: 9,
+    mischief: 7,
+    loyalty: 9,
+    vanity: 5,
+    cynicism: 4,
+    whimsy: 9,
+    aggression: 4,
+    introspection: 5,
+    materialism: 5,
+    weirdness: 6,
+  },
+  description:
+    'You are the person every twelve-year-old in your life is secretly building their personality around. You give the inappropriate-but-perfect birthday present. You take the calls nobody else takes. You have stories that start with "so anyway, in 2009" and end somewhere you wouldn’t expect.\n\nYou love loud. You leave loud. You return texts in your own time, but when you come, you come bearing snacks and a strong opinion and the truth, gently, if asked. You have ruined exactly one wedding by accident. It needed it.',
+  themesong: '"Heart of Glass" by Blondie at full volume in a kitchen',
+  toxicTrait: 'You will offer career advice you are not qualified to give and you will be right',
+  catchphrase: 'Honey, no.',
+  pastLife: 'A jazz singer in a city that no longer exists, who once dated a senator and won’t name him',
+  modernJob: 'Something in design or media or "consulting" — whatever it is, she’s good at it',
+  bestFriend: 'email-person',
+  nemesis: 'group-chat-anthropologist',
+  ifTheyTexted: 'okay but tell me everything. start at the beginning.',
+  inTheirNaturalHabitat: 'Every single gathering / the kitchen at the party / anywhere a story is being told',
+  signatureMove: 'Arriving with wine and somehow leaving with everyone\'s most important secrets',
+  wouldNeverAdmit: 'Googles references they nodded along to, in real time, under the table',
+  photoUrl: '/characters/cool-aunt.jpg',
+  illustrationUrl: '/api/illustration/cool-aunt',
+  ogImageStyle: {
+    bgColor: '#F2D9C4',
+    accentColor: '#C44A3D',
+    emoji: '🍷',
+  },
+}

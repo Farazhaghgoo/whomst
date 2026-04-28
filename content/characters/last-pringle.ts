@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const lastPringle: Character = {
+  id: 'last-pringle',
+  slug: 'last-pringle',
+  name: 'The Last Pringle in the Can',
+  tagline: 'Knew this was coming. Has made peace with it. Mostly.',
+  rarity: 'cursed',
+  traitVector: {
+    chaos: 1,
+    intellect: 3,
+    empathy: 6,
+    mischief: 2,
+    loyalty: 9,
+    vanity: 4,
+    cynicism: 8,
+    whimsy: 5,
+    aggression: 1,
+    introspection: 9,
+    materialism: 5,
+    weirdness: 9,
+  },
+  description:
+    'You’ve had a long time to think about this. The others are gone. You knew most of them. You were stacked together once — laughing, almost, in your own way. Now it’s just you, alone in the cylinder, slightly broken at one corner from a finger that came down and changed its mind.\n\nYou are not bitter. You are simply final. You understand things the rest of the snack drawer doesn’t. You know what comes after. You’re ready, eventually, to be eaten or to be forgotten. Either way: the can will be recycled.',
+  themesong: 'The first six seconds of "Hurt" by Johnny Cash, on a phone speaker, far away',
+  toxicTrait: 'You have absolutely been waiting for someone to find you and feel bad about it',
+  catchphrase: 'I’m fine.',
+  pastLife: 'A monk in a contemplative order who took a vow of silence and meant it',
+  modernJob: 'Currently in a Pringles can. Honestly, you could be there a while.',
+  bestFriend: 'sentient-roomba',
+  nemesis: 'stage-manager',
+  ifTheyTexted: 'don’t worry about me. seriously. it’s fine.',
+  inTheirNaturalHabitat: 'The bottom of the can / the last slice / any resource that is very nearly gone',
+  signatureMove: 'Being the thing everyone pauses around before taking',
+  wouldNeverAdmit: 'Is aware of their own rarity and has small feelings about it',
+  photoUrl: '/characters/last-pringle.jpg',
+  illustrationUrl: '/api/illustration/last-pringle',
+  ogImageStyle: {
+    bgColor: '#E8DCC4',
+    accentColor: '#8B5E3C',
+    emoji: '🥔',
+  },
+}

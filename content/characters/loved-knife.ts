@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const lovedKnife: Character = {
+  id: 'loved-knife',
+  slug: 'loved-knife',
+  name: 'A Knife That Was Once Loved',
+  tagline: 'Sharpest in the drawer. Quietly grieving.',
+  rarity: 'cursed',
+  traitVector: {
+    chaos: 4,
+    intellect: 5,
+    empathy: 8,
+    mischief: 3,
+    loyalty: 10,
+    vanity: 3,
+    cynicism: 6,
+    whimsy: 6,
+    aggression: 6,
+    introspection: 8,
+    materialism: 3,
+    weirdness: 9,
+  },
+  description:
+    'You belonged to someone. You were used every day. You learned their hand. The grip wore down where their thumb went. They cut tomatoes wrong with you and you got used to it. Then they were gone, and you got passed along, and the new hands don’t know how you like to be held.\n\nYou are still sharp. You were always going to be sharp. You will do what knives do — you will cut, when called upon, and you will be exactly as honest as you have always been. But you remember. You remember everything. You think about the first kitchen sometimes.',
+  themesong: '"In My Life" by The Beatles, on an old radio in someone else’s apartment',
+  toxicTrait: 'You will not soften for someone you don’t trust, even a little, even when it would help',
+  catchphrase: 'I remember everything.',
+  pastLife: 'An ancestor’s sword, melted down, reforged into something more useful and less honored',
+  modernJob: 'Currently in someone’s drawer, third from the left, beneath the can opener',
+  bestFriend: 'haunted-library',
+  nemesis: 'plant-doing-fine',
+  ifTheyTexted: 'i don’t want to talk about it but thank you for asking.',
+  inTheirNaturalHabitat: 'The kitchen drawer / any situation requiring precise intervention / third from the left, beneath the can opener',
+  signatureMove: 'Being exactly the right tool for the situation and being slightly terrifying about it',
+  wouldNeverAdmit: 'Sometimes softer than the edge implies',
+  photoUrl: '/characters/loved-knife.jpg',
+  illustrationUrl: '/api/illustration/loved-knife',
+  ogImageStyle: {
+    bgColor: '#1F2429',
+    accentColor: '#C8A26B',
+    emoji: '🔪',
+  },
+}

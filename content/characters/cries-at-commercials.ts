@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const criesAtCommercials: Character = {
+  id: 'cries-at-commercials',
+  slug: 'cries-at-commercials',
+  name: 'The One Who Cried at a Paper Towel Ad',
+  tagline: 'It was about a dad teaching his daughter to drive. You don\'t need to explain yourself.',
+  rarity: 'uncommon',
+  traitVector: {
+    chaos: 4,
+    intellect: 5,
+    empathy: 10,
+    mischief: 2,
+    loyalty: 7,
+    vanity: 3,
+    cynicism: 2,
+    whimsy: 6,
+    aggression: 1,
+    introspection: 7,
+    materialism: 3,
+    weirdness: 4,
+  },
+  description:
+    'Your empathy is not calibrated to the stakes of the situation. It does not wait for appropriate moments. A stranger\'s dog recognizes you from a previous life and you feel it. A child at the grocery store waves at you and you think about impermanence for the next three days.\n\nPeople think this makes you easy to manipulate. They are correct. But they underestimate what it also makes you: the person everyone calls first when something goes wrong, the one who actually shows up, the one who remembers the small things that turned out to be the big things.',
+  themesong: '"The Night Will Always Win" by Manchester Orchestra — you felt this one in your skeleton',
+  toxicTrait: 'You have apologized to a plant you accidentally killed',
+  catchphrase: 'No, I\'m fine. It\'s just — okay it got to me a little.',
+  pastLife: 'A medieval village healer who cried at every single birth, death, and minor injury',
+  modernJob: 'Social worker / therapist / person everyone treats as a therapist without asking',
+  bestFriend: 'cool-aunt',
+  nemesis: 'the-ick-generator',
+  ifTheyTexted: 'hey are you okay. i just had a feeling',
+  inTheirNaturalHabitat: 'Anywhere something touching is happening / a dog video at 2pm on a Tuesday / anyone\'s good news',
+  signatureMove: 'Feeling it before they\'ve understood what "it" even is',
+  wouldNeverAdmit: 'Has a personal playlist specifically for crying to and it has 40 songs on it',
+  photoUrl: '/characters/cries-at-commercials.jpg',
+  illustrationUrl: '/api/illustration/cries-at-commercials',
+  ogImageStyle: {
+    bgColor: '#E8EEF8',
+    accentColor: '#5570A8',
+    emoji: '🥺',
+  },
+}

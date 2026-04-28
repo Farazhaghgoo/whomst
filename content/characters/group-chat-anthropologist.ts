@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const groupChatAnthropologist: Character = {
+  id: 'group-chat-anthropologist',
+  slug: 'group-chat-anthropologist',
+  name: 'The Group Chat Anthropologist',
+  tagline: 'Lurking in field notes since 2014.',
+  rarity: 'common',
+  traitVector: {
+    chaos: 3,
+    intellect: 8,
+    empathy: 7,
+    mischief: 5,
+    loyalty: 8,
+    vanity: 3,
+    cynicism: 6,
+    whimsy: 5,
+    aggression: 2,
+    introspection: 9,
+    materialism: 3,
+    weirdness: 5,
+  },
+  description:
+    'You are the quietest person in every group chat and somehow the most informed. You read every message, react to almost none, and know exactly which two members are about to fall out and who will side with whom. You don’t start the drama. You curate it. You’re basically Margaret Mead with read receipts off.\n\nFriends call you "weirdly perceptive." What they mean is "deeply terrifying in a useful way."',
+  themesong: '"Pyramid Song" by Radiohead, but only the part where it’s slightly threatening',
+  toxicTrait: 'You’ve screenshotted things "for the archive" that you will never share with anyone, ever',
+  catchphrase: 'I’m just observing.',
+  pastLife: 'A medieval scribe who quietly added shade to the margins of royal decrees',
+  modernJob: 'UX researcher who is suspiciously good at qualitative interviews',
+  bestFriend: 'bartender',
+  nemesis: 'cool-aunt',
+  ifTheyTexted: 'no i saw it. just thinking.',
+  inTheirNaturalHabitat: 'The edge of any gathering / the quietest seat at the table / a group chat they\'ve been observing since 2019',
+  signatureMove: 'Sending a 3-paragraph voice note analyzing something minor that just happened',
+  wouldNeverAdmit: 'Gets a small private satisfaction when they predicted someone\'s behavior exactly right',
+  photoUrl: '/characters/group-chat-anthropologist.jpg',
+  illustrationUrl: '/api/illustration/group-chat-anthropologist',
+  ogImageStyle: {
+    bgColor: '#EDE3D2',
+    accentColor: '#3A6B5C',
+    emoji: '👀',
+  },
+}

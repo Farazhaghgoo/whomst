@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const unhingedPinterest: Character = {
+  id: 'unhinged-pinterest',
+  slug: 'unhinged-pinterest',
+  name: 'The Pinterest Board That Gained Sentience',
+  tagline: 'The vision is clear. The execution is aggressive. The aesthetic is non-negotiable.',
+  rarity: 'cursed',
+  traitVector: {
+    chaos: 7,
+    intellect: 4,
+    empathy: 2,
+    mischief: 6,
+    loyalty: 2,
+    vanity: 9,
+    cynicism: 3,
+    whimsy: 7,
+    aggression: 5,
+    introspection: 1,
+    materialism: 9,
+    weirdness: 6,
+  },
+  description:
+    'You have a vision. The vision involves linen, a specific shade of terracotta, candles that cost more than a meal, and a very particular vibe you have been cultivating since 2019. The vision does not have room for things that are not the vision.\n\nYou redecorate when stressed. You buy things to feel better and occasionally it works. You have curated your surroundings to within an inch of their lives and the result is objectively beautiful and also slightly airless. People come to your apartment and feel vaguely underdressed. This is not intentional. This is just what happens when you build a space that perfectly reflects the interior of a mood board.',
+  themesong: '"Paris" by Chainsmokers — you\'ve forgotten this says something about you',
+  toxicTrait: 'You have felt genuine distress about a purchase that didn\'t match the vision',
+  catchphrase: 'The whole aesthetic is ruined now.',
+  pastLife: 'A French court decorator who developed strong opinions about chair legs',
+  modernJob: 'Interior designer / art director / the person who redoes the office kitchen without asking',
+  bestFriend: 'aspiring-influencer',
+  nemesis: 'one-who-left-it-all',
+  ifTheyTexted: 'okay i found the exact lamp. it\'s $340. i\'m getting it.',
+  inTheirNaturalHabitat: 'Any interior that could be improved / the furniture section of a store they didn\'t mean to enter / a Zara Home',
+  signatureMove: 'Rearranging something and not mentioning it to see if anyone notices',
+  wouldNeverAdmit: 'Sometimes the thing they bought doesn\'t fit the vision and they buy something else to fix it',
+  photoUrl: '/characters/unhinged-pinterest.jpg',
+  illustrationUrl: '/api/illustration/unhinged-pinterest',
+  ogImageStyle: {
+    bgColor: '#FEEAF8',
+    accentColor: '#D81B60',
+    emoji: '📌',
+  },
+}

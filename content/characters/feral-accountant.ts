@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const feralAccountant: Character = {
+  id: 'feral-accountant',
+  slug: 'feral-accountant',
+  name: 'The Feral Accountant',
+  tagline: 'Uses spreadsheets the way other people use weapons.',
+  rarity: 'cursed',
+  traitVector: {
+    chaos: 6,
+    intellect: 9,
+    empathy: 2,
+    mischief: 7,
+    loyalty: 5,
+    vanity: 3,
+    cynicism: 8,
+    whimsy: 1,
+    aggression: 8,
+    introspection: 5,
+    materialism: 7,
+    weirdness: 4,
+  },
+  description:
+    'You are not disorganized. You are not chaotic in the conventional sense. The chaos is internal, invisible, and directed. You have built extremely precise systems for your own purposes and you deploy them with an aggression that unsettles people who were expecting a normal professional interaction.\n\nYou have sent an email at 6:43am that made a VP apologize within four hours. You have found discrepancies no one else looked for. You have color-coded something in a way that made the other person in the meeting go quiet. You are loyal to correctness above all else, which means you are not always easy to work with, and you do not care, because you are almost always right.',
+  themesong: '"Power" by Kanye West — specifically as you\'re finishing the spreadsheet',
+  toxicTrait: 'You have corrected someone\'s budget in a social setting at a party',
+  catchphrase: 'Actually, if you look at the numbers—',
+  pastLife: 'A medieval tax collector who found errors in the king\'s accounts and sent a very polite letter about it',
+  modernJob: 'CFO / forensic accountant / the person who reviews the contracts no one else read',
+  bestFriend: 'stage-manager',
+  nemesis: '3am-goblin',
+  ifTheyTexted: 'i found something in the budget. it\'s fine. it\'s not fine. we need to talk.',
+  inTheirNaturalHabitat: 'A spreadsheet at 11pm / any budget that hasn\'t been looked at closely enough / a very organized receipts folder',
+  signatureMove: 'Finding the thing in the numbers before anyone knew something was wrong',
+  wouldNeverAdmit: 'Gets a quiet satisfaction from finding errors that borders on concerning',
+  photoUrl: '/characters/feral-accountant.jpg',
+  illustrationUrl: '/api/illustration/feral-accountant',
+  ogImageStyle: {
+    bgColor: '#E8EAF0',
+    accentColor: '#2C3E80',
+    emoji: '🧮',
+  },
+}

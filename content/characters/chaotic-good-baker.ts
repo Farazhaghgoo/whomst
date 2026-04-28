@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const chaoticGoodBaker: Character = {
+  id: 'chaotic-good-baker',
+  slug: 'chaotic-good-baker',
+  name: 'The One Who Bakes When They\'re Overwhelmed',
+  tagline: 'Stress-baked four loaves of bread at 2am and now everyone has bread.',
+  rarity: 'uncommon',
+  traitVector: {
+    chaos: 8,
+    intellect: 4,
+    empathy: 8,
+    mischief: 6,
+    loyalty: 7,
+    vanity: 3,
+    cynicism: 2,
+    whimsy: 8,
+    aggression: 2,
+    introspection: 3,
+    materialism: 2,
+    weirdness: 6,
+  },
+  description:
+    'When something is wrong you do not talk about it. You make things. You brought seventeen cupcakes to a meeting you were nervous about. You have stress-baked during arguments. You have texted "you okay?" along with a photo of something you just made at 1am and somehow this has worked every single time.\n\nYou operate with tremendous energy and zero plan. The plan reveals itself. The bread somehow always comes out. People come over and leave fed and slightly bewildered and that is, you have decided, exactly right.',
+  themesong: '"Dog Days Are Over" by Florence + the Machine — chaos as relief, not as warning',
+  toxicTrait: 'You deal with every crisis by creating a different, smaller, more solvable crisis',
+  catchphrase: 'I made you something.',
+  pastLife: 'A medieval baker who accidentally invented something new every week and definitely burned the place down twice',
+  modernJob: 'Pastry chef / event caterer / the one who brings food to every single gathering uninvited',
+  bestFriend: '3am-goblin',
+  nemesis: 'stage-manager',
+  ifTheyTexted: 'i made banana bread again. i know. i know. do you want some',
+  inTheirNaturalHabitat: 'The kitchen at 11pm / any crisis where showing up with food helps / a stand mixer at full speed',
+  signatureMove: 'Stress-baking at a scale that feeds twelve when only two people are stressed',
+  wouldNeverAdmit: 'The baking is the therapy and the thing you receive is a byproduct',
+  photoUrl: '/characters/chaotic-good-baker.jpg',
+  illustrationUrl: '/api/illustration/chaotic-good-baker',
+  ogImageStyle: {
+    bgColor: '#FFF3E0',
+    accentColor: '#E67C28',
+    emoji: '🧁',
+  },
+}

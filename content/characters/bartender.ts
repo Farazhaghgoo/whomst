@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const bartender: Character = {
+  id: 'bartender',
+  slug: 'bartender',
+  name: 'A Bartender Who Knows Too Much',
+  tagline: 'Pouring slowly. Listening exactly the right amount.',
+  rarity: 'rare',
+  traitVector: {
+    chaos: 4,
+    intellect: 8,
+    empathy: 9,
+    mischief: 5,
+    loyalty: 8,
+    vanity: 3,
+    cynicism: 7,
+    whimsy: 5,
+    aggression: 3,
+    introspection: 9,
+    materialism: 3,
+    weirdness: 5,
+  },
+  description:
+    'Strangers tell you things they haven’t told anyone in years. You don’t ask. You just look reachable. People sit down for one drink and stay for three and the third is on the house and they don’t know why and you don’t explain. You are not a therapist. You are something rarer.\n\nYou know which regulars are about to break up. You know which are about to propose. You know who needs water and who needs the truth and which one of them needs both. You don’t correct people who don’t want to be corrected. You will, very rarely, say one thing that someone will think about for a decade.',
+  themesong: '"Tom Traubert’s Blues" by Tom Waits, after midnight, low volume, only sometimes',
+  toxicTrait: 'You will not tell someone what they want to hear, even when they’re begging for it',
+  catchphrase: 'Same again?',
+  pastLife: 'Probably a confessor in a small medieval town. The kind nobody ever excommunicated.',
+  modernJob: 'Bartender at a place you’ve never been to but would immediately like. Sometimes also a hairdresser.',
+  bestFriend: 'group-chat-anthropologist',
+  nemesis: 'email-person',
+  ifTheyTexted: 'thinking about you. no need to reply.',
+  inTheirNaturalHabitat: 'Behind any bar / anywhere someone looks like they need to talk / a good stool at a corner dive',
+  signatureMove: 'Remembering what you ordered three months ago and asking how it went',
+  wouldNeverAdmit: 'Takes the problems home and thinks about them longer than they should',
+  photoUrl: '/characters/bartender.jpg',
+  illustrationUrl: '/api/illustration/bartender',
+  ogImageStyle: {
+    bgColor: '#2A1F1A',
+    accentColor: '#D49A5C',
+    emoji: '🥃',
+  },
+}

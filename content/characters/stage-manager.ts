@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const stageManager: Character = {
+  id: 'stage-manager',
+  slug: 'stage-manager',
+  name: 'A Stage Manager in the Middle of a Show',
+  tagline: 'Calm voice on the headset. The whole thing is on fire. Nobody knows.',
+  rarity: 'uncommon',
+  traitVector: {
+    chaos: 2,
+    intellect: 9,
+    empathy: 8,
+    mischief: 3,
+    loyalty: 9,
+    vanity: 2,
+    cynicism: 4,
+    whimsy: 4,
+    aggression: 3,
+    introspection: 7,
+    materialism: 4,
+    weirdness: 3,
+  },
+  description:
+    'A truck didn’t arrive. The lead is having a meltdown. The fly system jammed. You have not raised your voice once. You have a clipboard. You have a tone. You have, in the last forty minutes, made roughly two hundred decisions that would each individually break a normal person.\n\nWhen the show ends, everyone will say it was magic. You will know it wasn’t magic. You will know exactly what it was. You will quietly go home and have one drink and not text anyone about it.',
+  themesong: '"Working in the Coal Mine" — but a clean cover, because the original is too sentimental',
+  toxicTrait: 'You will not let someone else fix something you can fix faster yourself',
+  catchphrase: 'Standing by. Ready when you are.',
+  pastLife: 'A wartime air-traffic controller who probably saved your grandfather and never told anyone',
+  modernJob: 'Whatever the title is, the job is "the operation continues." Often theatre, sometimes ops.',
+  bestFriend: '3am-goblin',
+  nemesis: 'last-pringle',
+  ifTheyTexted: 'handled. don’t worry about it.',
+  inTheirNaturalHabitat: 'The sidelines of any event / a detailed spreadsheet / any situation that needs someone to actually run it',
+  signatureMove: 'Making a backup plan for the backup plan before anyone knows there\'s a plan yet',
+  wouldNeverAdmit: 'Occasionally fantasizes about letting everything be someone else\'s problem for once',
+  photoUrl: '/characters/stage-manager.jpg',
+  illustrationUrl: '/api/illustration/stage-manager',
+  ogImageStyle: {
+    bgColor: '#1A1A1A',
+    accentColor: '#E8C547',
+    emoji: '🎧',
+  },
+}

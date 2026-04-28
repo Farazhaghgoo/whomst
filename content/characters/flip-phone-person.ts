@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const flipPhonePerson: Character = {
+  id: 'flip-phone-person',
+  slug: 'flip-phone-person',
+  name: 'Person Still Using a Flip Phone Unironically',
+  tagline: 'Not a statement. Just hasn\'t gotten around to it.',
+  rarity: 'common',
+  traitVector: {
+    chaos: 2,
+    intellect: 6,
+    empathy: 6,
+    mischief: 2,
+    loyalty: 8,
+    vanity: 2,
+    cynicism: 3,
+    whimsy: 4,
+    aggression: 2,
+    introspection: 6,
+    materialism: 2,
+    weirdness: 4,
+  },
+  description:
+    'You are not making a point. That\'s the thing people don\'t understand. They see the phone and assume there\'s a manifesto. There\'s no manifesto. The plan was always to upgrade and then the upgrade kept not happening and now it\'s been four years and honestly it\'s fine.\n\nYou are loyal to things past the point of convenience. Friends, routines, opinions formed in 2014. The phone is a symptom. You are the kind of person who still goes to the same restaurant they went to in college not because it\'s good but because it\'s yours.',
+  themesong: '"Fast Car" by Tracy Chapman — not nostalgic, just still accurate',
+  toxicTrait: 'You have stonewalled four group chats by simply not having iMessage',
+  catchphrase: 'Sorry, what? I don\'t have that app.',
+  pastLife: 'A lighthouse keeper who was genuinely content and not secretly yearning',
+  modernJob: 'Something that doesn\'t need to be more complicated than it is',
+  bestFriend: 'diner-stayer',
+  nemesis: 'aspiring-influencer',
+  ifTheyTexted: 'hey. can you call me? actually can you call me back from this number',
+  inTheirNaturalHabitat: 'The same coffee shop / a landline / any routine that has not changed in several years',
+  signatureMove: 'Saying "you can just call me" to someone who has never considered calling anyone',
+  wouldNeverAdmit: 'Knows their reliability is their whole thing and leans into it deliberately',
+  photoUrl: '/characters/flip-phone-person.jpg',
+  illustrationUrl: '/api/illustration/flip-phone-person',
+  ogImageStyle: {
+    bgColor: '#E8EDE4',
+    accentColor: '#5C7A5C',
+    emoji: '📱',
+  },
+}

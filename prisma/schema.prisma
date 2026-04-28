@@ -1,0 +1,69 @@
+// Whomst — Prisma schema
+// Postgres on Neon. DATABASE_URL is the pooled connection (PgBouncer);
+// DIRECT_URL is the direct connection used by `prisma migrate`.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// One row per completed quiz playthrough. The short `code` is what users share.
+// Identical answer patterns produce the same code, so this table is effectively
+// deduped on (code) — we use upsert to count playthroughs without writing
+// duplicate rows.
+model QuizSession {
+  id            String   @id @default(cuid())
+  code          String   @unique
+  characterId   String
+  // 12-D trait vector as { trait: number }. Stored for analytics + debugging
+  // tuning decisions; not used to render the result page (we re-score from code).
+  traitVector   Json
+  // Hashed (not raw) IP and UA — see HASH_SALT in env.
+  ipHash        String?
+  userAgentHash String?
+  createdAt     DateTime @default(now())
+  // Denormalized count of how many times this exact code has been hit.
+  // Cheap signal for "X% of takers got this same result pattern".
+  hitCount      Int      @default(1)
+
+  shareEvents   ShareEvent[]
+
+  @@index([characterId, createdAt])
+  @@index([createdAt])
+}
+
+// Per-character aggregate counter, recomputed hourly from QuizSession.
+// Used to display rarity ("only 0.3% of people get this") without an
+// expensive count() on every result page render.
+model CharacterStat {
+  characterId String   @id
+  count       Int      @default(0)
+  lastUpdated DateTime @default(now()) @updatedAt
+}
+
+// Email capture from the result page.
+model EmailSignup {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  source    String?  // e.g. "result_page", "footer", etc.
+  createdAt DateTime @default(now())
+}
+
+// Tracks which channels people share through. Useful for later affiliate /
+// monetization decisions and for picking which platforms to optimize for.
+model ShareEvent {
+  id        String   @id @default(cuid())
+  code      String
+  channel   String   // "copy", "x", "instagram", "tiktok", "friend"
+  createdAt DateTime @default(now())
+
+  session   QuizSession? @relation(fields: [code], references: [code], onDelete: SetNull)
+
+  @@index([code])
+  @@index([channel, createdAt])
+}

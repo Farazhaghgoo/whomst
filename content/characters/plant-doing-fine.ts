@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const plantDoingFine: Character = {
+  id: 'plant-doing-fine',
+  slug: 'plant-doing-fine',
+  name: 'A Plant That’s Doing Just Fine, Actually',
+  tagline: 'Turned toward the light. Not in a hurry.',
+  rarity: 'common',
+  traitVector: {
+    chaos: 1,
+    intellect: 4,
+    empathy: 7,
+    mischief: 1,
+    loyalty: 7,
+    vanity: 1,
+    cynicism: 1,
+    whimsy: 6,
+    aggression: 1,
+    introspection: 6,
+    materialism: 1,
+    weirdness: 4,
+  },
+  description:
+    'You are not lazy. You are not unambitious. You have simply decided that whatever the rest of the world is panicking about isn’t worth panicking about. You drink water. You catch sun. You grow when it’s your turn to grow and you rest when it’s not.\n\nPeople think you have it figured out. You don’t — you’ve just opted out of needing to. They will catch up. Or they won’t. Either way, you’re fine. You really, truly are fine.',
+  themesong: '"Here Comes the Sun" — but the long acoustic version, the one that doesn’t hurry',
+  toxicTrait: 'You will not match someone’s urgency just because they want you to',
+  catchphrase: 'It’ll work out.',
+  pastLife: 'Probably this exact same plant. Reincarnation didn’t take. You were already at peace.',
+  modernJob: 'You appear to have a job. Nobody is sure exactly what it is. You are paid on time.',
+  bestFriend: 'witch-tea',
+  nemesis: 'detective',
+  ifTheyTexted: 'no rush. whenever.',
+  inTheirNaturalHabitat: 'A sunny windowsill / farmer\'s markets at 8am / any room with consistent natural light',
+  signatureMove: 'Apologizing quietly to the plant when they forget to water it',
+  wouldNeverAdmit: 'Has given every plant a name and occasionally narrates their lives to them',
+  photoUrl: '/characters/plant-doing-fine.jpg',
+  illustrationUrl: '/api/illustration/plant-doing-fine',
+  ogImageStyle: {
+    bgColor: '#E7EAD8',
+    accentColor: '#5C8350',
+    emoji: '🪴',
+  },
+}

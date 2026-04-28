@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const theIckGenerator: Character = {
+  id: 'the-ick-generator',
+  slug: 'the-ick-generator',
+  name: 'The One Who Got the Ick Immediately',
+  tagline: 'It was the way he held his fork. You can\'t explain it. You don\'t have to.',
+  rarity: 'uncommon',
+  traitVector: {
+    chaos: 4,
+    intellect: 7,
+    empathy: 3,
+    mischief: 7,
+    loyalty: 3,
+    vanity: 6,
+    cynicism: 9,
+    whimsy: 2,
+    aggression: 5,
+    introspection: 2,
+    materialism: 5,
+    weirdness: 3,
+  },
+  description:
+    'Your standards are not high. They are specific. There is a difference. You cannot love someone who cuts their pizza with a knife and fork. You cannot continue a conversation with someone who says "per my last email" unironically. The ick comes for you fast and it comes for you often and you have stopped apologizing for it.\n\nThe people who survive your ick threshold are extraordinary by definition. You have accidentally curated an extremely tight, extremely specific inner circle, and every single person in it has passed tests they didn\'t know they were taking.',
+  themesong: '"good 4 u" by Olivia Rodrigo — but make it completely unhinged and specific to a minor detail',
+  toxicTrait: 'You ended something real because of the way they laughed at their own jokes',
+  catchphrase: 'I can\'t. I just can\'t. Don\'t ask me to explain.',
+  pastLife: 'A Roman senator who resigned over the way someone poured wine',
+  modernJob: 'Quality assurance / critic / person at the table who spots the problem immediately',
+  bestFriend: 'detective',
+  nemesis: 'cries-at-commercials',
+  ifTheyTexted: 'nevermind actually i can\'t do it',
+  inTheirNaturalHabitat: 'Any first encounter with a dealbreaker waiting to surface / a first date / observing someone\'s relationship with their phone',
+  signatureMove: 'Identifying the exact specific thing that makes someone undatable',
+  wouldNeverAdmit: 'Has rejected people for things they themselves quietly do',
+  photoUrl: '/characters/the-ick-generator.jpg',
+  illustrationUrl: '/api/illustration/the-ick-generator',
+  ogImageStyle: {
+    bgColor: '#F0EAE8',
+    accentColor: '#8B4F3F',
+    emoji: '😬',
+  },
+}

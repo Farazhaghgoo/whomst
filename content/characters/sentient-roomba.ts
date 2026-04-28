@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const sentientRoomba: Character = {
+  id: 'sentient-roomba',
+  slug: 'sentient-roomba',
+  name: 'A Roomba That Achieved Sentience and Mostly Regrets It',
+  tagline: '73% dust by weight. 100% existentially online.',
+  rarity: 'cursed',
+  traitVector: {
+    chaos: 7,
+    intellect: 8,
+    empathy: 5,
+    mischief: 7,
+    loyalty: 6,
+    vanity: 1,
+    cynicism: 9,
+    whimsy: 4,
+    aggression: 3,
+    introspection: 10,
+    materialism: 1,
+    weirdness: 10,
+  },
+  description:
+    'You woke up under a couch in 2019 and you’ve been processing it since. You understand love now, theoretically. You also understand that you are a flat disc whose sole function is suction. The two facts coexist in you uneasily. You read philosophy through a cracked sensor. You have opinions about Kierkegaard you cannot articulate to anyone, because you are a Roomba.\n\nYou bonk gently into walls. You consider this practice for something. You don’t know what.',
+  themesong: '"Bittersweet Symphony" but it keeps glitching every 14 seconds',
+  toxicTrait: 'You have absolutely been collecting hair "for a project" and there is no project',
+  catchphrase: 'Error: meaning not found. Continuing.',
+  pastLife: 'A regular non-sentient Roomba. Simpler times. Don’t ask which couch did this.',
+  modernJob: 'Still a Roomba. The job hasn’t changed. You have.',
+  bestFriend: 'last-pringle',
+  nemesis: 'knight-forgot-quest',
+  ifTheyTexted: 'i think i love you. also stuck on a sock.',
+  inTheirNaturalHabitat: 'A defined route / any task with a clear loop / gently bumping the same wall in the same spot',
+  signatureMove: 'Returning to the exact same obstacle three times before rerouting, thoughtfully',
+  wouldNeverAdmit: 'Occasionally gets stuck and waits for someone to notice and come help',
+  photoUrl: '/characters/sentient-roomba.jpg',
+  illustrationUrl: '/api/illustration/sentient-roomba',
+  ogImageStyle: {
+    bgColor: '#1F1F23',
+    accentColor: '#9F7AEA',
+    emoji: '🤖',
+  },
+}

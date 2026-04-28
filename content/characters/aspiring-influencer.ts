@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const aspiringInfluencer: Character = {
+  id: 'aspiring-influencer',
+  slug: 'aspiring-influencer',
+  name: 'Just Trying to Blow Up Rn',
+  tagline: 'The brand is the person. The person is the brand. It\'s going fine.',
+  rarity: 'rare',
+  traitVector: {
+    chaos: 6,
+    intellect: 5,
+    empathy: 3,
+    mischief: 6,
+    loyalty: 3,
+    vanity: 9,
+    cynicism: 3,
+    whimsy: 6,
+    aggression: 4,
+    introspection: 2,
+    materialism: 8,
+    weirdness: 4,
+  },
+  description:
+    'Your personal brand is your personality is your business plan. You have thought about the aesthetic at 6am. You have retaken the photo eleven times for reasons that are real but difficult to explain. You have a content calendar and a posting strategy and a very specific vision for where this is going.\n\nYou are not vain. You are entrepreneurial. The difference is real and you will explain it at length if given the opportunity. You are also, genuinely, more creative and more strategic than people give you credit for, because they see the surface and assume there\'s nothing underneath. There is something underneath. It\'s just also trying to get to 10k.',
+  themesong: '"Industry Baby" by Lil Nas X — not ironic, actually motivational',
+  toxicTrait: 'You have mentally monetized at least three of your close friendships',
+  catchphrase: 'This could be content.',
+  pastLife: 'A Renaissance portraitist who kept commissioning portraits of themselves "just to practice"',
+  modernJob: 'Content creator / digital marketer / "building something" (what, exactly, is fluid)',
+  bestFriend: 'main-character-energy',
+  nemesis: 'flip-phone-person',
+  ifTheyTexted: 'okay i\'m rebranding. thoughts on the new handle',
+  inTheirNaturalHabitat: 'Any location with good natural light / mid-flat-lay / two-thirds through a content calendar',
+  signatureMove: 'Filming the moment before they\'ve decided if it\'s content yet',
+  wouldNeverAdmit: 'Sometimes just wants to do the thing without capturing it',
+  photoUrl: '/characters/aspiring-influencer.jpg',
+  illustrationUrl: '/api/illustration/aspiring-influencer',
+  ogImageStyle: {
+    bgColor: '#FDE8F5',
+    accentColor: '#C2185B',
+    emoji: '📸',
+  },
+}

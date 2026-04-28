@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const witchTea: Character = {
+  id: 'witch-tea',
+  slug: 'witch-tea',
+  name: 'A Witch Who Mostly Just Likes Tea',
+  tagline: 'Powerful enough to hex a man. Will not. Tea is steeping.',
+  rarity: 'uncommon',
+  traitVector: {
+    chaos: 5,
+    intellect: 7,
+    empathy: 9,
+    mischief: 6,
+    loyalty: 8,
+    vanity: 4,
+    cynicism: 3,
+    whimsy: 9,
+    aggression: 2,
+    introspection: 7,
+    materialism: 4,
+    weirdness: 7,
+  },
+  description:
+    'Yes, you could turn him into a frog. You won’t. He isn’t worth the cleanup and you have a kettle on. You have nine different teas and rules about which one solves which feeling. You have opinions about tarot but politely. You befriend every animal that wanders into your yard.\n\nYour friends bring you their problems and leave with a mug of something warm and a vague sense that things will be fine. They will be. You don’t know how you do it. You’re a witch. Probably that.',
+  themesong: '"Witchy Woman" by Eagles, ironically, and then sincerely after the second cup',
+  toxicTrait: 'Will absolutely cast a small protective spell on you without asking. Sorry. It’s done.',
+  catchphrase: 'Have you eaten today?',
+  pastLife: 'A medieval village herbalist who definitely cured something they shouldn’t have been able to cure',
+  modernJob: 'Manages a co-op bookstore. Knows every regular’s order. Suspiciously good at giving advice.',
+  bestFriend: 'plant-doing-fine',
+  nemesis: 'sentient-roomba',
+  ifTheyTexted: 'made too much soup. coming over.',
+  inTheirNaturalHabitat: 'The kitchen at 11pm / any antique shop / a specific stall at the farmers market they\'ve been going to for years',
+  signatureMove: 'Making tea as a diagnostic tool — the type you need says everything',
+  wouldNeverAdmit: 'Talks to their plants more than most of the humans in their life and finds this completely reasonable',
+  photoUrl: '/characters/witch-tea.jpg',
+  illustrationUrl: '/api/illustration/witch-tea',
+  ogImageStyle: {
+    bgColor: '#F0E7D4',
+    accentColor: '#7C4A8E',
+    emoji: '🫖',
+  },
+}

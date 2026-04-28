@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const threeAmGoblin: Character = {
+  id: '3am-goblin',
+  slug: '3am-goblin',
+  name: 'The 3AM Productivity Goblin',
+  tagline: 'Built three apps tonight. None of them work. All of them are beautiful.',
+  rarity: 'uncommon',
+  traitVector: {
+    chaos: 9,
+    intellect: 8,
+    empathy: 5,
+    mischief: 8,
+    loyalty: 5,
+    vanity: 5,
+    cynicism: 5,
+    whimsy: 7,
+    aggression: 4,
+    introspection: 7,
+    materialism: 4,
+    weirdness: 7,
+  },
+  description:
+    'You don’t have a problem. You have eleven projects. You have eleven projects because none of them are exactly the project, and the project is out there, you can feel it, you’ll start it tomorrow. Or tonight. It’s already tonight. It’s 3am. It’s 4am. You’ve made coffee twice and forgotten about it once.\n\nDaylight humans don’t understand. They think you should sleep on a normal schedule. You sleep when the work releases you, which it doesn’t, ever, because the work is always almost done.',
+  themesong: 'Anything by Aphex Twin, but only the tracks that sound like a panic attack having an idea',
+  toxicTrait: 'You will start a new side project to procrastinate finishing a different side project',
+  catchphrase: 'Wait, hear me out.',
+  pastLife: 'A medieval inventor who definitely died testing one of their own machines',
+  modernJob: '"It’s complicated." (It is. They have three jobs and one of them is a Discord server.)',
+  bestFriend: 'stage-manager',
+  nemesis: 'email-person',
+  ifTheyTexted: 'okay so i know it’s late but i had an idea and i need to tell someone before i lose it',
+  inTheirNaturalHabitat: 'The kitchen at 3am / any open-all-night place / the internet\'s worst and most interesting hours',
+  signatureMove: 'Starting a new elaborate project at the exact moment sleep became available',
+  wouldNeverAdmit: 'Sometimes the weird 3am thing actually works and they never tell anyone it happened',
+  photoUrl: '/characters/3am-goblin.jpg',
+  illustrationUrl: '/api/illustration/3am-goblin',
+  ogImageStyle: {
+    bgColor: '#1E1E2A',
+    accentColor: '#7AE5D9',
+    emoji: '💻',
+  },
+}

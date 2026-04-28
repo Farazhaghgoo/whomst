@@ -1,0 +1,43 @@
+import type { Character } from '@/lib/quiz/types'
+
+export const emailPerson: Character = {
+  id: 'email-person',
+  slug: 'email-person',
+  name: 'The One Who Sends "Circling Back On This"',
+  tagline: 'Operating from a calendar so full it scares people.',
+  rarity: 'common',
+  traitVector: {
+    chaos: 2,
+    intellect: 8,
+    empathy: 6,
+    mischief: 2,
+    loyalty: 8,
+    vanity: 5,
+    cynicism: 4,
+    whimsy: 3,
+    aggression: 3,
+    introspection: 5,
+    materialism: 7,
+    weirdness: 2,
+  },
+  description:
+    'You are the most quietly responsible person in any room. You replied to the email at 9:47am. You replied to the follow-up at 9:51am. You have a system. Other people don’t fully understand the system but they trust the system because the system has, so far, never failed them.\n\nYou would die for a clean inbox. You have died, slightly, several times, for a clean inbox. You don’t hate fun — you’ve scheduled it for Saturday and you’re looking forward to it.',
+  themesong: '"You Get What You Give" by New Radicals — clean, optimistic, slightly suspicious of itself',
+  toxicTrait: 'You have absolutely re-sent an email "in case it got lost" twelve hours after sending it',
+  catchphrase: 'Just bumping this to the top of your inbox.',
+  pastLife: 'A 1950s switchboard operator who knew every secret in town and used exactly none of them',
+  modernJob: 'Senior project manager / chief of staff / actual reason the team functions',
+  bestFriend: 'cool-aunt',
+  nemesis: '3am-goblin',
+  ifTheyTexted: 'just confirming we’re still on for 7. do you need me to bring anything.',
+  inTheirNaturalHabitat: 'Inbox Zero at 7:12am / the notes app / any system that has a state called "resolved"',
+  signatureMove: 'Sending a follow-up email labeled "just bumping this" within 12 hours of the original',
+  wouldNeverAdmit: 'Re-reads their own sent emails sometimes. For comfort.',
+  photoUrl: '/characters/email-person.jpg',
+  illustrationUrl: '/api/illustration/email-person',
+  ogImageStyle: {
+    bgColor: '#EAE4D6',
+    accentColor: '#2C5470',
+    emoji: '📧',
+  },
+}
